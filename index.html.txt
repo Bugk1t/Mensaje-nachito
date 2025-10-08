@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un mensaje para ti</title>
+    <style>
+        body {
+            /* GIF de fondo */
+            background-image: url('https://media4.giphy.com/media/v1.Y2lkPTZjMDliOTUyNTNpbzJsYzZ0bTMxZmY4dWU0YWdqd3R4OHBxdTYzajQ4ZGZ4NnhsayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/wl6l9trsOaktq/giphy.gif');
+            
+            /* Ajustes para que el fondo cubra toda la pantalla */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            
+            /* Centrar el contenido */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente para que el texto sea legible */
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        h1 {
+            color: white;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+
+        .gif-petting {
+            max-width: 80%;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>TE AMO NACHITO VOZZO</h1>
+        <img class="gif-petting" src="https://media1.tenor.com/m/vX-jedmxEDcAAAAC/couple-petting.gif" alt="Pareja Acariciándose">
+    </div>
+
+</body>
+</html>
